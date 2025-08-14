@@ -1,0 +1,12 @@
+# Configuration files with secrets
+config.py
+
+# Pickle files with user data
+obj/*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Voice files
+*.ogg
